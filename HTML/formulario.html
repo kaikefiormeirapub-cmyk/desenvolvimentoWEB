@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/styleForm.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Informações Pessoais</h1>
+    <form>
+        <div>
+            <label for="id_usuario">Nome Completo</label>
+            <input type="text" name="nm_usuario" id="id_usuario" placeholder="Informe aqui" required>
+        </div>
+
+        <div>
+            <label for="data_nasc">Data de Nascimento</label>
+            <input type="date" name="data_nasc" id="id_data" required>
+        </div>
+
+        <div>
+            <label for="id_masculino">Masculino</label>
+            <input name="in_masculino" id="id_masculino" type="radio" value="Masculino">
+        </div>
+
+        <div>
+            <label for="id_feminino">Feminino</label>
+            <input name="in_feminino" id="id_feminino" type="radio" value="Feminino">
+        </div>
+
+        <div>
+            <label for="id_outro">Outro</label>
+            <input name="in_outro" id="in_outro" type="radio" value="Outro">
+        </div>
+
+        <div>
+            <label for="id_email">E-mail</label>
+            <input type="email" name="email_usuario" id="id_email" placeholder="Informe seu e-mail">
+        </div>
+
+        <div>
+            <h1>Expêriencia Profissional</h1>
+
+            <label for="id_exprofissional">Último cargo ocupado:</label>
+            <input type="text" name="exp_usuario" id="exp_profissional">
+        </div>
+
+        <div>
+            <label for="id_empresas">Empresa anterior</label>
+            <input name="empresa_anterior" type="text" id="id_empresas">
+        </div>
+
+        <div>
+            <label for="id_anosexp">Anos de expêriencia</label>
+            <input name="anos_experiencia" type="number" id="id_anosexp">
+
+            <strong>
+                <p>Áreas de especialização</p>
+            </strong>
+
+            <label for="id_tecnologia">Tecnologia</label>
+            <input name="area_tecnologia" id="id_tecnologia" type="checkbox">
+
+            <label for="id_marketing">Marketing</label>
+            <input name="area_marketing" id="id_marketing" type="checkbox">
+
+            <label for="id_financas">Finanças</label>
+            <input name="area_financas" id="id_financas" type="checkbox">
+
+            <label for="id_rh">Recursos Humanos</label>
+            <input name="area_rh" id="id_rh" type="checkbox">
+        </div>
+
+        <div>
+            <h1>Educação</h1>
+
+            <strong>
+                <p>Nível de escolaridade:</p>
+            </strong>
+            <select name="select_escolaridade" for="id_escolaridade" multiple>
+                <option>Ensino Fundamental</option>
+                <option>Ensino Médio</option>
+                <option>Técnico</option>
+                <option>Graduação</option>
+                <option>Pós Graduação</option>
+            </select>
+
+            <label for="id_instituto">Instituição de ensino</label>
+            <input name="inst_ensino" id="id_instituto" type="text">
+
+            <label for="id_curso">Curso</label>
+            <input name="curso_usuario" id="id_curso" type="text">
+
+            <label for="id_anoconclusao">Ano de conclusão</label>
+            <input name="ano_conclusao" id="id_anoconclusao" type="text">
+        </div>
+
+        <div>
+            <h1>Anexo de Documentos</h1>
+
+            <label for="id_curriculo">Currículo:</label>
+            <input name="curriculo_usuario" id="id_curriculo" type="file">
+
+            <label for="id_carta">Carta de apresentação:</label>
+            <input name="carta_usuario" id="id_carta" type="file">
+
+            <label for="id_foto">Fotografia recente:</label>
+            <input name="foto_usuario" id="id_foto" type="file">
+        </div>
+
+    </form>
+
+</body>
+
+</html>
